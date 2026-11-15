@@ -1,42 +1,39 @@
 class Solution {
     public void swap(int[] nums,int i,int j){
-          int temp=nums[i];
-          nums[i]=nums[j];
-          nums[j]=temp;
+        int temp=nums[i];
+        nums[i]=nums[j];
+        nums[j]=temp;
+    }
+    public void reverse(int[]arr,int start,int end){
+        int i=start;
+        int j=end;
+        while(i<j){
+            int temp=arr[i];
+            arr[i]=arr[j];
+            arr[j]=temp;
+            i++;
+            j--;
         }
-        public void reverse(int[]arr,int start,int end){
-            int i=start,j=end;
-            while(i<j){
-                int temp=arr[i];
-                arr[i]=arr[j];
-                arr[j]=temp;
-                i++;
-                j--;
-            }
-        }
+    }
     public void nextPermutation(int[] nums) {
         int ind =-1;
-        int n=nums.length;
-        
+        int n=nums.length; 
         for(int i=n-2;i>=0;i--){
-           if( nums[i]<nums[i+1]){;
-             ind=i;
-             break;
-           }
+           if(nums[i]<nums[i+1]){
+                ind=i;
+                break;
+            }
         }
         if(ind==-1){
-            reverse (nums,0,n-1);
+            reverse(nums,0,n-1);
             return;
         }
         for(int i=n-1;i>ind;i--){
             if(nums[i]>nums[ind]){
-            swap(nums,i,ind);
-            break;
+                swap(nums,i,ind);
+                break;
             }
         }
-        
         reverse (nums,ind+1,n-1);
-        
-       
     }
 }
