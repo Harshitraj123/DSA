@@ -15,16 +15,16 @@ class Solution {
     }
     public long merge(int[] nums,int low,int mid,int high) {
         long count = 0;
-        int j = mid + 1;
-        for (int i = low; i <= mid; i++) {
-            while (j<=high && (long)nums[i]>2L*nums[j]){
-                j++;
+        int i=low;
+        for(int j=mid+1;j<=high;j++) {
+            while (i<=mid && (long)nums[i]<=2L*nums[j]){
+                i++;
             }
-            count+=j-(mid+1);
+            count+=mid-i+1;
         }
         int[] temp=new int[high-low+1];
-        int i=low;
-        j=mid+1;
+        i=low;
+        int j=mid+1;
         int k=0;
         while (i<=mid && j<=high) {
             if(nums[i]<=nums[j]) {
