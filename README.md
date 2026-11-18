@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Harshitraj123/DSA/tree/master/0057-insert-interval) |
 | [0073-set-matrix-zeroes](https://github.com/Harshitraj123/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Harshitraj123/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Harshitraj123/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harshitraj123/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Harshitraj123/DSA/tree/master/0085-maximal-rectangle) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Harshitraj123/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Harshitraj123/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Harshitraj123/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Harshitraj123/DSA/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshitraj123/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/Harshitraj123/DSA/tree/master/1901-find-a-peak-element-ii) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshitraj123/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harshitraj123/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/Harshitraj123/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Harshitraj123/DSA/tree/master/0131-palindrome-partitioning) |
 | [0402-remove-k-digits](https://github.com/Harshitraj123/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshitraj123/DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -287,5 +290,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harshitraj123/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Harshitraj123/DSA/tree/master/0131-palindrome-partitioning) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
