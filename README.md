@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harshitraj123/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Harshitraj123/DSA/tree/master/0085-maximal-rectangle) |
+| [0225-implement-stack-using-queues](https://github.com/Harshitraj123/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/Harshitraj123/DSA/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/Harshitraj123/DSA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Harshitraj123/DSA/tree/master/0496-next-greater-element-i) |
@@ -296,4 +297,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Harshitraj123/DSA/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Harshitraj123/DSA/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
