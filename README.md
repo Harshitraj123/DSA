@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Harshitraj123/DSA/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Harshitraj123/DSA/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Harshitraj123/DSA/tree/master/0234-palindrome-linked-list) |
 ## Hash Table
 |  |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Harshitraj123/DSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Harshitraj123/DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/Harshitraj123/DSA/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Stack
 |  |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Harshitraj123/DSA/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
 ## Sliding Window
 |  |
 | ------- |
