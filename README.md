@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Harshitraj123/DSA/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Harshitraj123/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Harshitraj123/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Harshitraj123/DSA/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Harshitraj123/DSA/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/Harshitraj123/DSA/tree/master/0860-lemonade-change) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Harshitraj123/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Harshitraj123/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 ## Stack
 |  |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Harshitraj123/DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/Harshitraj123/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Harshitraj123/DSA/tree/master/0455-assign-cookies) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitraj123/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Merge Sort
 |  |
