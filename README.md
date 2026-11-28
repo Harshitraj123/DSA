@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Harshitraj123/DSA/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Harshitraj123/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Harshitraj123/DSA/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/Harshitraj123/DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/Harshitraj123/DSA/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshitraj123/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/Harshitraj123/DSA/tree/master/0410-split-array-largest-sum) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Harshitraj123/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshitraj123/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshitraj123/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0217-contains-duplicate](https://github.com/Harshitraj123/DSA/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshitraj123/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshitraj123/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/Harshitraj123/DSA/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/Harshitraj123/DSA/tree/master/0148-sort-list) |
+| [0217-contains-duplicate](https://github.com/Harshitraj123/DSA/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Harshitraj123/DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/Harshitraj123/DSA/tree/master/0435-non-overlapping-intervals) |
