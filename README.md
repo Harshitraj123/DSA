@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Harshitraj123/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Harshitraj123/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Harshitraj123/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshitraj123/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshitraj123/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Harshitraj123/DSA/tree/master/0496-next-greater-element-i) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/Harshitraj123/DSA/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/Harshitraj123/DSA/tree/master/0148-sort-list) |
+| [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Harshitraj123/DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/Harshitraj123/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Harshitraj123/DSA/tree/master/0455-assign-cookies) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Harshitraj123/DSA/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Harshitraj123/DSA/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/Harshitraj123/DSA/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/Harshitraj123/DSA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Harshitraj123/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0940-distinct-subsequences-ii](https://github.com/Harshitraj123/DSA/tree/master/0940-distinct-subsequences-ii) |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Harshitraj123/DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Harshitraj123/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Harshitraj123/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Sliding Window
 |  |
