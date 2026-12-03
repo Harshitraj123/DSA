@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Harshitraj123/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harshitraj123/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshitraj123/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0367-valid-perfect-square](https://github.com/Harshitraj123/DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Harshitraj123/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/Harshitraj123/DSA/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/Harshitraj123/DSA/tree/master/0493-reverse-pairs) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Harshitraj123/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Harshitraj123/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
+| [0367-valid-perfect-square](https://github.com/Harshitraj123/DSA/tree/master/0367-valid-perfect-square) |
 | [0523-continuous-subarray-sum](https://github.com/Harshitraj123/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
