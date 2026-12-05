@@ -2,11 +2,7 @@ class Solution {
     public long totalSum(int[] nums, long divisor, long threshold) {
         long sum = 0;
         for (int i = 0; i < nums.length; i++) {
-            long value = (nums[i] + divisor - 1) / divisor;
-            sum += value;
-            if (sum > threshold) {
-                return sum;
-            }
+            sum+= (nums[i] + divisor - 1) / divisor;
         }
         return sum;
     }
