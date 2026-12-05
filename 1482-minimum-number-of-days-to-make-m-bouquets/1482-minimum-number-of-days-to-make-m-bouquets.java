@@ -28,7 +28,7 @@ class Solution {
         int high=maxi;
         int ans=-1;       
         while(low<=high){
-            int mid=(low+high)/2;
+            int mid=low+(high-low)/2;
             if(possible(bloomDay,mid,m,k)==true){
                 ans=mid;
                 high=mid-1;
