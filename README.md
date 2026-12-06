@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/Harshitraj123/DSA/tree/master/2187-minimum-time-to-complete-trips) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshitraj123/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Binary Search
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harshitraj123/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Harshitraj123/DSA/tree/master/2187-minimum-time-to-complete-trips) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/Harshitraj123/DSA/tree/master/0860-lemonade-change) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Harshitraj123/DSA/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Harshitraj123/DSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitraj123/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harshitraj123/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Merge Sort
 |  |
 | ------- |
