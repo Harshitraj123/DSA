@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshitraj123/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 ## Binary Search
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2187-minimum-time-to-complete-trips](https://github.com/Harshitraj123/DSA/tree/master/2187-minimum-time-to-complete-trips) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 ## Dynamic Programming
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Harshitraj123/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Harshitraj123/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Harshitraj123/DSA/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
+| [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 ## Greedy
 |  |
 | ------- |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Harshitraj123/DSA/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Harshitraj123/DSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 ## Prefix Sum
 |  |
