@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Harshitraj123/DSA/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
+| [3453-separate-squares-i](https://github.com/Harshitraj123/DSA/tree/master/3453-separate-squares-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Harshitraj123/DSA/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
+| [3453-separate-squares-i](https://github.com/Harshitraj123/DSA/tree/master/3453-separate-squares-i) |
 ## Dynamic Programming
 |  |
 | ------- |
