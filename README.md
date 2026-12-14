@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Harshitraj123/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Harshitraj123/DSA/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Harshitraj123/DSA/tree/master/0875-koko-eating-bananas) |
+| [0896-monotonic-array](https://github.com/Harshitraj123/DSA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/Harshitraj123/DSA/tree/master/0905-sort-array-by-parity) |
 | [0907-sum-of-subarray-minimums](https://github.com/Harshitraj123/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Harshitraj123/DSA/tree/master/0918-maximum-sum-circular-subarray) |
