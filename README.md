@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Harshitraj123/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Harshitraj123/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/Harshitraj123/DSA/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/Harshitraj123/DSA/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Harshitraj123/DSA/tree/master/0704-binary-search) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Harshitraj123/DSA/tree/master/0719-find-k-th-smallest-pair-distance) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Harshitraj123/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Harshitraj123/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Harshitraj123/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/Harshitraj123/DSA/tree/master/0645-set-mismatch) |
 | [0923-3sum-with-multiplicity](https://github.com/Harshitraj123/DSA/tree/master/0923-3sum-with-multiplicity) |
 | [0930-binary-subarrays-with-sum](https://github.com/Harshitraj123/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Harshitraj123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Harshitraj123/DSA/tree/master/0455-assign-cookies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Harshitraj123/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0645-set-mismatch](https://github.com/Harshitraj123/DSA/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/Harshitraj123/DSA/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Harshitraj123/DSA/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Harshitraj123/DSA/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -482,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Harshitraj123/DSA/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Harshitraj123/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Harshitraj123/DSA/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/Harshitraj123/DSA/tree/master/0645-set-mismatch) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Harshitraj123/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Sliding Window
 |  |
