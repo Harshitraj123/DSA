@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Harshitraj123/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Harshitraj123/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1051-height-checker](https://github.com/Harshitraj123/DSA/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Harshitraj123/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1207-unique-number-of-occurrences](https://github.com/Harshitraj123/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Harshitraj123/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0981-time-based-key-value-store](https://github.com/Harshitraj123/DSA/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Harshitraj123/DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Harshitraj123/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Harshitraj123/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/Harshitraj123/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0923-3sum-with-multiplicity](https://github.com/Harshitraj123/DSA/tree/master/0923-3sum-with-multiplicity) |
 | [1051-height-checker](https://github.com/Harshitraj123/DSA/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Harshitraj123/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Harshitraj123/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Harshitraj123/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -496,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/Harshitraj123/DSA/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/Harshitraj123/DSA/tree/master/0455-assign-cookies) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -625,8 +629,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0912-sort-an-array](https://github.com/Harshitraj123/DSA/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Harshitraj123/DSA/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Harshitraj123/DSA/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Harshitraj123/DSA/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
