@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Harshitraj123/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Harshitraj123/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Harshitraj123/DSA/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/Harshitraj123/DSA/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harshitraj123/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Harshitraj123/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Harshitraj123/DSA/tree/master/0189-rotate-array) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Harshitraj123/DSA/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Harshitraj123/DSA/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/Harshitraj123/DSA/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/Harshitraj123/DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Harshitraj123/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Harshitraj123/DSA/tree/master/0217-contains-duplicate) |
 | [0324-wiggle-sort-ii](https://github.com/Harshitraj123/DSA/tree/master/0324-wiggle-sort-ii) |
@@ -589,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/Harshitraj123/DSA/tree/master/0164-maximum-gap) |
 | [0287-find-the-duplicate-number](https://github.com/Harshitraj123/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/Harshitraj123/DSA/tree/master/0523-continuous-subarray-sum) |
 ## Quickselect
@@ -619,10 +622,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/Harshitraj123/DSA/tree/master/0164-maximum-gap) |
 | [0912-sort-an-array](https://github.com/Harshitraj123/DSA/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/Harshitraj123/DSA/tree/master/0164-maximum-gap) |
 | [0912-sort-an-array](https://github.com/Harshitraj123/DSA/tree/master/0912-sort-an-array) |
 ## Counting Sort
 |  |
