@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2560-house-robber-iv](https://github.com/Harshitraj123/DSA/tree/master/2560-house-robber-iv) |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Harshitraj123/DSA/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Harshitraj123/DSA/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
 | [3453-separate-squares-i](https://github.com/Harshitraj123/DSA/tree/master/3453-separate-squares-i) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/Harshitraj123/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Harshitraj123/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Harshitraj123/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Harshitraj123/DSA/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2141-maximum-running-time-of-n-computers](https://github.com/Harshitraj123/DSA/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Harshitraj123/DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/Harshitraj123/DSA/tree/master/2517-maximum-tastiness-of-candy-basket) |
+| [2780-minimum-index-of-a-valid-split](https://github.com/Harshitraj123/DSA/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/Harshitraj123/DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 ## Merge Sort
 |  |
