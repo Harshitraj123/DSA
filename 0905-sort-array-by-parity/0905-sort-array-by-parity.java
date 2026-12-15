@@ -1,23 +1,22 @@
 class Solution {
-    public void swap(int [] nums, int left, int right){
-            int temp=nums[left];
-            nums[left]=nums[right];
-            nums[right]=temp;
+    public void swap(int [] nums,int low,int high){
+        int temp=nums[low];
+        nums[low]=nums[high];
+        nums[high]=temp;
     }
     public int[] sortArrayByParity(int[] nums) {
-        int left=0;
-        int right=nums.length-1;
-        while(left<right){
-            if(nums[left]%2==0){
-                left++;
-            }
-            else if(nums[right]%2!=0){
-                right--;
+        int low=0;
+        int high=nums.length-1;
+        int mid=0;
+        while(mid<=high){
+            if(nums[mid]%2==0){
+                swap(nums,mid,low);
+                low++;
+                mid++;
             }
             else{
-                swap(nums,left,right);
-                left++;
-                right--;
+                swap(nums,mid,high);
+                high--;
             }
         }
         return nums;
