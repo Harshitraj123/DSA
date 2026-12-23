@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Harshitraj123/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Harshitraj123/DSA/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/Harshitraj123/DSA/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/Harshitraj123/DSA/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Harshitraj123/DSA/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Harshitraj123/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Harshitraj123/DSA/tree/master/0056-merge-intervals) |
@@ -571,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Harshitraj123/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0051-n-queens](https://github.com/Harshitraj123/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Harshitraj123/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Harshitraj123/DSA/tree/master/0131-palindrome-partitioning) |
@@ -694,4 +696,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Harshitraj123/DSA/tree/master/0881-boats-to-save-people) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Harshitraj123/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
