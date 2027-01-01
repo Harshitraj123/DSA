@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Harshitraj123/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Harshitraj123/DSA/tree/master/0342-power-of-four) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Harshitraj123/DSA/tree/master/0779-k-th-symbol-in-grammar) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Harshitraj123/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1922-count-good-numbers](https://github.com/Harshitraj123/DSA/tree/master/1922-count-good-numbers) |
 ## Hash Table
 |  |
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Harshitraj123/DSA/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/Harshitraj123/DSA/tree/master/0735-asteroid-collision) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Harshitraj123/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Harshitraj123/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshitraj123/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Range Minimum/Maximum Query
@@ -582,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/Harshitraj123/DSA/tree/master/0940-distinct-subsequences-ii) |
 | [0981-time-based-key-value-store](https://github.com/Harshitraj123/DSA/tree/master/0981-time-based-key-value-store) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Harshitraj123/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/Harshitraj123/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/Harshitraj123/DSA/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [1898-maximum-number-of-removable-characters](https://github.com/Harshitraj123/DSA/tree/master/1898-maximum-number-of-removable-characters) |
 ## Bit Manipulation
