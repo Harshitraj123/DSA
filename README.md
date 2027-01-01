@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Harshitraj123/DSA/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Harshitraj123/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Harshitraj123/DSA/tree/master/0342-power-of-four) |
+| [0390-elimination-game](https://github.com/Harshitraj123/DSA/tree/master/0390-elimination-game) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Harshitraj123/DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Harshitraj123/DSA/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Harshitraj123/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Harshitraj123/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Harshitraj123/DSA/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Harshitraj123/DSA/tree/master/0367-valid-perfect-square) |
+| [0390-elimination-game](https://github.com/Harshitraj123/DSA/tree/master/0390-elimination-game) |
 | [0441-arranging-coins](https://github.com/Harshitraj123/DSA/tree/master/0441-arranging-coins) |
 | [0523-continuous-subarray-sum](https://github.com/Harshitraj123/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Harshitraj123/DSA/tree/master/0628-maximum-product-of-three-numbers) |
