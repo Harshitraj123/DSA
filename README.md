@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Harshitraj123/DSA/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Harshitraj123/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Harshitraj123/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1898-maximum-number-of-removable-characters](https://github.com/Harshitraj123/DSA/tree/master/1898-maximum-number-of-removable-characters) |
 | [1901-find-a-peak-element-ii](https://github.com/Harshitraj123/DSA/tree/master/1901-find-a-peak-element-ii) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Harshitraj123/DSA/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
@@ -471,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Harshitraj123/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Harshitraj123/DSA/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Harshitraj123/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1922-count-good-numbers](https://github.com/Harshitraj123/DSA/tree/master/1922-count-good-numbers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshitraj123/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/Harshitraj123/DSA/tree/master/3296-minimum-number-of-seconds-to-make-mountain-height-zero) |
@@ -610,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Harshitraj123/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Harshitraj123/DSA/tree/master/0779-k-th-symbol-in-grammar) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Harshitraj123/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Harshitraj123/DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Sliding Window
 |  |
@@ -677,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Harshitraj123/DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Harshitraj123/DSA/tree/master/0131-palindrome-partitioning) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Harshitraj123/DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -725,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Harshitraj123/DSA/tree/master/0204-count-primes) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Number Theory
 |  |
 | ------- |
@@ -755,6 +760,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Harshitraj123/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Harshitraj123/DSA/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
